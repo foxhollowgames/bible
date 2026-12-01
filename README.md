@@ -142,6 +142,6 @@ Run these checks locally before using the existing GitHub Pages publication work
 Future agents must read `AGENTS.md`, `WRITING-GUIDE.md`, and `BIBLE-SOURCE-POLICY.md` before changing study content.
 Complete original-text coverage does not imply a new full review of every external linked work.
 
-## Optional analytics
+## Analytics
 
-The consent-gated analytics source is in the hub repository at viewer/analytics.js. Run npm run sync-analytics there to update the module and persistent HTML templates. Run this volume's HTML generator after changing book.html. Analytics choices lets visitors accept, decline, or withdraw. Only broad site sections are reported, not chapter or search state. See the hub README for privacy settings and verification instructions.
+The analytics source is in the hub repository at viewer/analytics.js. Run npm run sync-analytics there to update the module and persistent HTML templates. Run this volume's HTML generator after changing book.html. Analytics is on by default, and browsers with a European time zone are asked first. Analytics choices lets visitors accept, decline, or withdraw, and a decline stays saved. Only broad site sections are reported, not chapter or search state. See the hub README for privacy settings and verification instructions.
